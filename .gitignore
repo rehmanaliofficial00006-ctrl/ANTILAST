@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.*
+!.env.example
+database/apis.json
+database/telegram.json
+
+# Dependencies & Runtime Data
+node_modules/
+session/
+sessions/
+tmp/
+temp/
+logs/
+*.log
+.updates/
+database/env.json
+island.json
+survival_user.json
+database/island.json
+database/survival_user.json

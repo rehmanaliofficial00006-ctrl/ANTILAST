@@ -1,0 +1,1 @@
+{"enabled":true,"ramThresholdPct":85,"checkIntervalSec":60,"cooldownMin":15,"alertRam":true,"alertSubbot":true,"alertApi":true,"notifyWhatsApp":true,"ownerPhone":""}

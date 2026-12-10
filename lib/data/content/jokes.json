@@ -1,0 +1,405 @@
+{
+  "lang": "mixed",
+  "items": [
+    [
+      "Programmer ko andhera kyun pasand hota hai?",
+      "Kyunke light bugs ko attract karti hai! 🐛"
+    ],
+    [
+      "Computer ko kabhi sardi kyun nahi lagti?",
+      "Kyunke us mein pehle se bohat saari Windows hoti hain! 🪟"
+    ],
+    [
+      "Kaunsi machhli tair nahi sakti?",
+      "Tin ke dabbe wali sardine machhli! 🐟"
+    ],
+    [
+      "Calendar hamesha busy kyun rehta hai?",
+      "Kyunke us ke paas har din ki date hoti hai! 📅"
+    ],
+    [
+      "Seb (Apple) ne doctor ko kyun bhagaya?",
+      "Kyunke roz ek seb khane se doctor door rehta hai! 🍎"
+    ],
+    [
+      "Kaunsi kitab hamesha udas rehti hai?",
+      "Math ki kitab — kyunki us mein bohat zyada problems hoti hain! 📘"
+    ],
+    [
+      "Chai ki pyali chammach se kyun sharmai?",
+      "Kyunke chammach baar baar usay ghumata rehta hai! ☕"
+    ],
+    [
+      "Wi-Fi signal lift mein kyun thak jata hai?",
+      "Kyunke upar neeche aate jate us ka network drop ho jata hai! 📶"
+    ],
+    [
+      "Mobile phone subah sab se pehle kya mangta hai?",
+      "Charging — bilkul hamari chai ki tarah! 🔋"
+    ],
+    [
+      "Murgi ne sadak kyun paar ki?",
+      "Doosri taraf wala shawarma corner check karne ke liye! 🐔"
+    ],
+    [
+      "Ustad ne kaha zero ki ahmiyat batao.",
+      "Shagird bola: Sir agar paper mein akela aaye to rula deta hai, aur number ke aage aaye to hasa deta hai! 😂"
+    ],
+    [
+      "Cycle akeli khari kyun nahi ho sakti?",
+      "Kyunke wo two-tired hoti hai! 🚲"
+    ],
+    [
+      "Ghar ki ghari kyun ruk gayi?",
+      "Shayad us ne bhi Sunday ki chhutti manane ka faisla kar liya! ⏰"
+    ],
+    [
+      "Pencil aur eraser mein best friend kaun hai?",
+      "Eraser — jo har ghalti chupke se mita deta hai! ✏️"
+    ],
+    [
+      "Kaunsa darakht har kisi ke haath mein fit aa jata hai?",
+      "Palm tree! 🌴"
+    ],
+    [
+      "Ande ne plate ko dekh kar kya kaha?",
+      "Aaj phir mujhe toot kar bikharna parega — par omelet lajawab banega! 🍳"
+    ],
+    [
+      "Pahar itne mazboot kyun hote hain?",
+      "Kyunke wo apni jagah se hilte hi nahi, chahe kuch ho jaye! ⛰️"
+    ],
+    [
+      "Chappal ka sab se bara dushman kaun hai?",
+      "Tez baarish aur kachra! 🩴"
+    ],
+    [
+      "Billi ko computer mouse kyun pasand aaya?",
+      "Usay laga asli chooha wire ke sath baandha hua hai! 🐱"
+    ],
+    [
+      "Camera hamesha \"cheese\" kyun bulwata hai?",
+      "Taake har koi daant nikal kar muskuraye! 📸"
+    ],
+    [
+      "Baraf ko garmi mein sab se zyada kya darr lagta hai?",
+      "Pighal kar pani ho jane ka — bilkul exam mein memory ki tarah! 🧊"
+    ],
+    [
+      "Jootay aur jurab mein kya rishta hai?",
+      "Dono saath rehte hain, par jurab hamesha aik kho jati hai! 🧦"
+    ],
+    [
+      "Teacher: Kal kyun nahi aaye? Student: Kal khwab mein school chala gaya tha!",
+      "Teacher: To wahan homework kyun nahi kiya? Student: Break ho gayi thi! 😅"
+    ],
+    [
+      "Fan chhat par kyun latakta hai?",
+      "Kyunke zameen par ghoomega to log chappal maar dein ge! 🌀"
+    ],
+    [
+      "Gajar ne aaine mein dekh kar kya kaha?",
+      "Lagta hai meri aankhein tez karne ka time aa gaya! 🥕"
+    ],
+    [
+      "Smartphone itna smart kyun hota hai?",
+      "Kyunke us ke paas har sawal ka jawab... Google ke paas hota hai! 📱"
+    ],
+    [
+      "Train patri par hi kyun chalti hai?",
+      "Kyunke ghas par chalegi to ticket checker confused ho jayega! 🚆"
+    ],
+    [
+      "Kaunsi cheez bolti nahi par sab batati hai?",
+      "Tasveer — ek frame mein poori kahani suna deti hai! 🖼️"
+    ],
+    [
+      "Biscuit chai mein girne par kya kehta hai?",
+      "Bhai chammach lao, main dubki laga kar wapas aa raha hoon! 🍪"
+    ],
+    [
+      "Pillow aur blanket mein kya farq hai?",
+      "Ek sar ke neeche rehta hai aur doosra thand mein hero ban jata hai! 🛏️"
+    ],
+    [
+      "Exam hall mein pankha sab se zyada kyun ghoorta hai?",
+      "Usay lagta hai shayad student upar dekh kar koi formula dhoond raha hai! 📚"
+    ],
+    [
+      "Key hamesha lock ko kyun dhoondti hai?",
+      "Kyunke akele us ki koi value nahi hoti! 🔑"
+    ],
+    [
+      "Tota sab kuch kyun dohrata hai?",
+      "Kyunke us ke paas copy-paste ka built-in feature hai! 🦜"
+    ],
+    [
+      "Keyboard mein spacebar sab se bara kyun hota hai?",
+      "Taake ghalti ke baad thori jagah mil sake! ⌨️"
+    ],
+    [
+      "Aalu ne tamatar se kya kaha?",
+      "Tumhare bina biryani aur karahi dono adhoore lagte hain! 🥔🍅"
+    ],
+    [
+      "Chashma pehanne wale log zyada serious kyun lagte hain?",
+      "Kyunke un ke do nahi chaar aankhein lagti hain! 🤓"
+    ],
+    [
+      "Balloon hawa mein kyun urta hai?",
+      "Kyunke zameen par kisi ne pin pakri hui hoti hai! 🎈"
+    ],
+    [
+      "Mirror kabhi jhoot kyun nahi bolta?",
+      "Kyunke usay Photoshop nahi aata! 🪞"
+    ],
+    [
+      "Notebook ne pen se kya shikayat ki?",
+      "Tum mere upar itna zor se kyun chalte ho? Aaram se likho! 📝"
+    ],
+    [
+      "Raincoat baarish mein khush kyun rehta hai?",
+      "Kyunke poore saal mein sirf tabhi us ki izzat hoti hai! ☔"
+    ],
+    [
+      "Alarm clock har subah dushman kyun lagti hai?",
+      "Kyunke wo sab se pyari neend ke beech mein bol parti hai! ⏰"
+    ],
+    [
+      "Chidiya roz subah kyun gati hai?",
+      "Usay lagta hai us ke gaane se hi suraj nikalta hai! 🐦"
+    ],
+    [
+      "Cricket ball hamesha batsman se kyun bhaagti hai?",
+      "Usay pata hai bat se takrai to boundary paar jana parega! 🏏"
+    ],
+    [
+      "Toothpaste tube end par sab se zyada mehnati kyun ho jati hai?",
+      "Chhota sa dabao aur phir bhi 3 din nikal deti hai! 🪥"
+    ],
+    [
+      "Sardiyon mein razai chhorna itna mushkil kyun hai?",
+      "Kyunke razai ka gravity field Zameen se double hota hai! ❄️"
+    ],
+    [
+      "Lift hamesha upar neeche kyun karti hai?",
+      "Uski life mein ups and downs chalte rehte hain! 🛗"
+    ],
+    [
+      "Paper airplane hamesha door kyun jata hai?",
+      "Kyunke us ka ticket nahi lena parta! ✈️"
+    ],
+    [
+      "Namak chini se kya kehta hai?",
+      "Shakal se ek jaise hain, par zaban par aate hi asliyat khul jati hai! 🧂"
+    ],
+    [
+      "Mosquito ka favourite season kaunsa hota hai?",
+      "Wo raat jab aap mospell jalana bhool jayein! 🦟"
+    ],
+    [
+      "Bag hamesha bhari kyun rehta hai?",
+      "Kyunke half cheezein \"shayad kaam aa jayein\" soch kar rakhi hoti hain! 🎒"
+    ],
+    [
+      "Calculator sab se bharosemand dost kyun hai?",
+      "Kyunke aap hamesha us par count kar sakte hain! 🧮"
+    ],
+    [
+      "Headphones wire hamesha kyun ulajhte hain?",
+      "Pocket ke andar shayad un ki chhupi hui knot-tying class chalti hai! 🎧"
+    ],
+    [
+      "Chashme ke bina subah mobile screen kaisi lagti hai?",
+      "Modern abstract painting! 🎨"
+    ],
+    [
+      "Garmi mein ice cream tezi se kyun pighalti hai?",
+      "Use jaldi hoti hai aap ke haath se pehle khatam hone ki! 🍦"
+    ],
+    [
+      "Clock ki suiyan ek doosre ko kyun pakarti hain?",
+      "Har ghante ek baar hi sahi, par mil zaroor leti hain! ⌚"
+    ],
+    [
+      "Doodh ubalne se pehle kitchen se bahar niklein to kya hota hai?",
+      "Doodh foran bartan se bahar aa kar hello bolta hai! 🥛"
+    ],
+    [
+      "Shoes rack hamesha full kyun hota hai?",
+      "Ek left, ek right, aur 4 jo sirf shaadi mein pehne jate hain! 👟"
+    ],
+    [
+      "Kaunsi car kabhi petrol nahi mangti?",
+      "Cartoon wali car! 🚗"
+    ],
+    [
+      "Football match mein goal post kahan rehta hai?",
+      "Apni jagah khamosh, jab tak ball andar na aa jaye! ⚽"
+    ],
+    [
+      "Samosa itna popular kyun hai?",
+      "Kyunke us ke 3 kone hain aur teeno mein aalu aur masala barabar hai! 🥟"
+    ],
+    [
+      "Chai wale uncle ki yaaddasht itni tez kyun hoti hai?",
+      "Wo 20 logon ki cheeni aur patti ka hisab bina calculator ke yaad rakhte hain! ☕"
+    ],
+    [
+      "Google aur Ammi mein kya farq hai?",
+      "Google 1000 jawab deta hai, Ammi ek look se sab samjha deti hain! 😄"
+    ],
+    [
+      "Subah 5 minute aur sone ka wada kitna lamba hota hai?",
+      "Taqreeban 45 minute ke barabar! 😴"
+    ],
+    [
+      "Kaunsi button sab se zyada dabayi jati hai?",
+      "Skip Ad aur Snooze button! ⏭️"
+    ],
+    [
+      "Chashma gum ho jaye to kya mushkil hoti hai?",
+      "Chashma dhoondne ke liye bhi chashma chahiye hota hai! 👓"
+    ],
+    [
+      "Power bank hamesha tab khali kyun milta hai jab sab se zyada zaroorat ho?",
+      "Usay bhi shayad charge hone ke liye reminder chahiye! 🔌"
+    ],
+    [
+      "Kaunsa fruit hamesha time par aata hai?",
+      "Date (khajoor)! 🌴"
+    ],
+    [
+      "Traffic light laal se hari kyun hoti hai?",
+      "Peeche wale ke horn ki wajah se nahi, timer se! 🚦"
+    ],
+    [
+      "Fridge ka darwaza baar baar kholne se kya milta hai?",
+      "Kuch naya nahi, bas wohi purana dabba dobara dekhne ki tasalli! 🧊"
+    ],
+    [
+      "Homework Sunday raat 10 baje kyun yaad aata hai?",
+      "Kyunke tab tak weekend official khatam ho chuka hota hai! 📝"
+    ],
+    [
+      "Chhatri hawa tez chalne par kya karti hai?",
+      "Ulta ho kar dish antenna ban jati hai! ☂️"
+    ],
+    [
+      "Keyboard ka Delete button kya kehta hai?",
+      "Sab ki ghaltiyan mujh par hi khatam hoti hain! ⌫"
+    ],
+    [
+      "Garam pakoray barish mein zyada tasty kyun lagte hain?",
+      "Ye pakistani science ka sab se bara aur tasty raaz hai! 🌧️"
+    ],
+    [
+      "Suitcase packing ke waqt chhota kyun par jata hai?",
+      "Kyunke hum 2 din ke trip ke liye 10 din ke kapre rakhte hain! 🧳"
+    ],
+    [
+      "Notebook ka aakhri page itna special kyun hota hai?",
+      "Wahan rough work, doodles aur cricket score sab ek sath hota hai! 📓"
+    ],
+    [
+      "Pen khone ke baad kahan jata hai?",
+      "Usi secret duniya mein jahan rubber band aur hairpins jate hain! 🖊️"
+    ],
+    [
+      "Battery 1% par 2 ghante kaise chal jati hai?",
+      "Kyunke wo aakhri himmat hoti hai — bilkul exam ki akhri night! 🔋"
+    ],
+    [
+      "Screenshot le kar aap baad mein kya karte hain?",
+      "Kabhi dobara nahi dekhte, bas gallery bharte hain! 📱"
+    ],
+    [
+      "Wi-Fi password mehmaanon ko kyun nahi bataya jata?",
+      "Pehle salam dua, phir password milta hai! 🔐"
+    ],
+    [
+      "Doorbell bajte hi sab ek doosre ko kyun dekhte hain?",
+      "Ye dekhne ke liye ke aaj gate kaun kholega! 🚪"
+    ],
+    [
+      "Biryani mein elaichi aane par kya mehsoos hota hai?",
+      "Ek chhota sa plot twist! 🍛"
+    ],
+    [
+      "Chammach girne ki awaaz raat 2 baje double kyun ho jati hai?",
+      "Kyunke tab poora ghar khamosh concert hall bana hota hai! 🥄"
+    ],
+    [
+      "Sardiyon mein naha lena kaisa karnama hai?",
+      "Olympic gold medal ke barabar himmat ka kaam! 🚿"
+    ],
+    [
+      "Naya pen kharidne ke baad sab se pehle kya likhte hain?",
+      "Apna naam ya gool-gool lines rough paper par! ✍️"
+    ],
+    [
+      "Towel khud geela ho kar humein kaise sukhata hai?",
+      "Bas apni qurbani de kar! 🧺"
+    ],
+    [
+      "Baraf ke gole par sab se tez kya hota hai?",
+      "Doston ka \"mujhe bhi ek bite do\" kehna! 🍧"
+    ],
+    [
+      "Math book aur detective mein kya saman hai?",
+      "Dono hamesha X aur Y dhoondte rehte hain! 🔍"
+    ],
+    [
+      "Camera baghair flash ke andhere mein kya karta hai?",
+      "Sab kuch black wallpaper bana deta hai! 📷"
+    ],
+    [
+      "Clock ki battery khatam hone par kya hota hai?",
+      "Din mein do baar phir bhi bilkul sahi waqt batati hai! 🕰️"
+    ],
+    [
+      "Mausam thora thanda hote hi log kya search karte hain?",
+      "Coffee, chai ya soup ki recipe! 🍲"
+    ],
+    [
+      "Internet slow hone par hum router ko kya kehte hain?",
+      "Ek baar off kar ke on kar do, sab theek ho jayega! 📡"
+    ],
+    [
+      "Chhutti wale din neend jaldi kyun khul jati hai?",
+      "Jab alarm na ho to dimagh khud alarm ban jata hai! ☀️"
+    ],
+    [
+      "Aakhri piece pizza dekh kar log sharafat kyun dikhate hain?",
+      "Sab kehte hain aap le lo, par dil mein sab usay chahte hain! 🍕"
+    ],
+    [
+      "Charger ki wire sirf ek angle par kyun kaam karti hai?",
+      "Wo apna mood khud choose karti hai! ⚡"
+    ],
+    [
+      "Group chat mein sab se purani photo kis kaam aati hai?",
+      "Dost ki birthday par usay surprise dene ke! 🎂"
+    ],
+    [
+      "Naya notebook kharidne par pehle page par handwriting kaisi hoti hai?",
+      "Bilkul calligraphy jaisi — jo page 5 par doctor ki writing ban jati hai! ✍️"
+    ],
+    [
+      "Garmi mein AC remote kis ke haath mein hota hai?",
+      "Jo sab se pehle sofa par qabza kare! ❄️"
+    ],
+    [
+      "Pani puri ya golgappay khate waqt aakhri piece itna zaroori kyun hota hai?",
+      "Uss sukhi papri ke bina poora plan adhoora lagta hai! 🥟"
+    ],
+    [
+      "Bot se sawal pooch kar agar jawab pasand na aaye to user kya karta hai?",
+      "Dobara wahi command run karta hai jab tak sahi jawab na mile! 🤖"
+    ],
+    [
+      "Sab se acha joke kaunsa hota hai?",
+      "Jisay sun kar poora group bina soche ek sath hans pare! 😄"
+    ]
+  ]
+}

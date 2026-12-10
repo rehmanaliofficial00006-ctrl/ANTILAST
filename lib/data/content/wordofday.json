@@ -1,0 +1,405 @@
+{
+  "lang": "mixed",
+  "items": [
+    {
+      "word": "Serendipity",
+      "meaning": "Bina dhoonde ya bina plan kiye achanak kisi khoobsurat ya achhi cheez ka mil jana."
+    },
+    {
+      "word": "Petrichor",
+      "meaning": "Khushk mitti par pehli baarish girne ke baad aane wali taza aur dilkash khushbu."
+    },
+    {
+      "word": "Resilience",
+      "meaning": "Mushkil halat ya nakami ke baad dobara uth khare hone aur mazboot banne ki taqat."
+    },
+    {
+      "word": "Ephemeral",
+      "meaning": "Koi aisi khoobsurat cheez ya lamha jo bohat kam waqt ke liye ho magar gehra asar chhor jaye."
+    },
+    {
+      "word": "Wanderlust",
+      "meaning": "Duniya dekhne, naye shehar ghoomne aur safar karne ka gehra shauq."
+    },
+    {
+      "word": "Solitude",
+      "meaning": "Akelepan mein bhi sukoon mehsoos karna — khud ke sath khush aur mutmain rehna."
+    },
+    {
+      "word": "Ineffable",
+      "meaning": "Itna khoobsurat ya gehra ehsaas jisay alfaaz mein bayan karna mumkin na ho."
+    },
+    {
+      "word": "Euphoria",
+      "meaning": "Intehai khushi, josh aur sukoon ki kaifiyat."
+    },
+    {
+      "word": "Sonder",
+      "meaning": "Ye ehsaas ke har ajnabi shakhs ki bhi apni ek poori aur gehri zindagi hai."
+    },
+    {
+      "word": "Mellifluous",
+      "meaning": "Aisi meethi aur naram aawaz ya dhun jo sunne mein behad bhali lage."
+    },
+    {
+      "word": "Altruism",
+      "meaning": "Bina kisi zaati faide ke doosron ki bhalai aur madad karne ka jazba."
+    },
+    {
+      "word": "Equanimity",
+      "meaning": "Mushkil ya dabao wale halat mein bhi dimagh aur dil ka pursukoon aur mutawazan rehna."
+    },
+    {
+      "word": "Luminous",
+      "meaning": "Chamakdar aur roshni bikhairne wala — jo doosron ko bhi roshan kare."
+    },
+    {
+      "word": "Aurora",
+      "meaning": "Subah sadiq ki pehli roshni ya aasman par chamakne wali qudrati rangin roshni."
+    },
+    {
+      "word": "Eloquence",
+      "meaning": "Saaf, asardar aur khoobsurat tareeqe se apni baat bayan karne ka hunar."
+    },
+    {
+      "word": "Perseverance",
+      "meaning": "Rukawaton ke bawajood lagatar mehnat aur koshish jari rakhna."
+    },
+    {
+      "word": "Compassion",
+      "meaning": "Doosron ke dard ko samajh kar un ke liye narmi aur madad ka jazba rakhna."
+    },
+    {
+      "word": "Empathy",
+      "meaning": "Khud ko kisi doosre ki jagah rakh kar us ke jazbaat ko dil se mehsoos karna."
+    },
+    {
+      "word": "Zenith",
+      "meaning": "Kamyabi, hunar ya kisi cheez ka sab se buland muqam (peak)."
+    },
+    {
+      "word": "Halcyon",
+      "meaning": "Pursukoon, khushgawar aur sunehre guzre hue din."
+    },
+    {
+      "word": "Vellichor",
+      "meaning": "Purani kitabon ki dukaan mein ja kar mehsoos hone wala khaas sukoon."
+    },
+    {
+      "word": "Nostalgia",
+      "meaning": "Guzre hue bachpan ya pyari yaadon ko soch kar dil mein aane wala meetha ehsaas."
+    },
+    {
+      "word": "Gratitude",
+      "meaning": "Apni nematain aur logon ki madad par dil se shukar aur ehsan-mandi mehsoos karna."
+    },
+    {
+      "word": "Tenacity",
+      "meaning": "Apne maqsad par mazbooti se jame rehne aur kabhi na haar manne ki khoobi."
+    },
+    {
+      "word": "Magnanimous",
+      "meaning": "Bada dil rakhne wala — jo ghaltiyan maaf kar de aur khule dil se madad kare."
+    },
+    {
+      "word": "Quintessence",
+      "meaning": "Kisi cheez ka sab se khalis aur behtareen jauhar (essence)."
+    },
+    {
+      "word": "Tranquility",
+      "meaning": "Gehri shanti aur sukoon, jahan shor aur bechaini na ho."
+    },
+    {
+      "word": "Epiphany",
+      "meaning": "Achanak kisi baat ki gehri samajh ya roshan khayal ka dil mein utar aana."
+    },
+    {
+      "word": "Sagacity",
+      "meaning": "Gehri samajh, tajurba aur dur-andeshi ke sath sahih faisle karne ki aql."
+    },
+    {
+      "word": "Benevolent",
+      "meaning": "Reham-dil, meharban aur sab ki bhalai chahne wala shakhs."
+    },
+    {
+      "word": "Candid",
+      "meaning": "Bilkul saaf-go, sachha aur bina banawat ke baat karne wala."
+    },
+    {
+      "word": "Diligent",
+      "meaning": "Poore dhyan, mehnat aur zimadari se kaam karne wala."
+    },
+    {
+      "word": "Ethos",
+      "meaning": "Kisi shakhs, group ya mashray ki buniyadi qadrein aur soch."
+    },
+    {
+      "word": "Flourish",
+      "meaning": "Tezi se tarakki karna, khilna aur behtareen haal mein barhna."
+    },
+    {
+      "word": "Harmony",
+      "meaning": "Aapas mein mil jul kar aur pyaar se ek sur mein rehna."
+    },
+    {
+      "word": "Integrity",
+      "meaning": "Tanhaai mein bhi aur bheed mein bhi sachai aur usoolon par qayam rehna."
+    },
+    {
+      "word": "Jubilant",
+      "meaning": "Bari jeet ya khushkhabri par dil se khush aur josh mein hona."
+    },
+    {
+      "word": "Kinship",
+      "meaning": "Dilon ka gehra rishta, apnapan aur ek jaisa ehsaas."
+    },
+    {
+      "word": "Lucid",
+      "meaning": "Bilkul saaf, asaan aur samajh mein aane wala bayan."
+    },
+    {
+      "word": "Momentum",
+      "meaning": "Aage barhne ki wo taqat jo musalsal chalne se khud barhti jati hai."
+    },
+    {
+      "word": "Nurture",
+      "meaning": "Pyaar aur tawajjo se kisi cheez ya rishtay ko barhana aur sanwarna."
+    },
+    {
+      "word": "Optimism",
+      "meaning": "Mushkil waqt mein bhi achay nateeje aur roshni ki umeed rakhna."
+    },
+    {
+      "word": "Prudence",
+      "meaning": "Aage ka soch kar samajhdari aur ehtiyat se qadam uthana."
+    },
+    {
+      "word": "Radiance",
+      "meaning": "Andruni khushi aur noor jo chehre aur baaton se jhalakta ho."
+    },
+    {
+      "word": "Sincerity",
+      "meaning": "Dil ki sachai aur khuloos — bina kisi dikhawe ke."
+    },
+    {
+      "word": "Tactful",
+      "meaning": "Bina kisi ka dil dukhaye sahih waqt par samajhdari se baat kehna."
+    },
+    {
+      "word": "Unwavering",
+      "meaning": "Aisa irada ya bharosa jo kisi bhi mushkil se hile nahi."
+    },
+    {
+      "word": "Vivacious",
+      "meaning": "Zinda-dil, khush-mizaaj aur energy se bhara hua shakhs."
+    },
+    {
+      "word": "Wisdom",
+      "meaning": "Sirf maloomat nahi balkay zindagi ke tajurbe se sahih raasta chunne ki samajh."
+    },
+    {
+      "word": "Zeal",
+      "meaning": "Kisi achay kaam ko karne ka sacha shauq aur josh."
+    },
+    {
+      "word": "Amity",
+      "meaning": "Doston aur qomon ke darmiyan pur-aman aur khushgawar dosti."
+    },
+    {
+      "word": "Brilliance",
+      "meaning": "Non-stop mehnat aur tezi se chamakne wali zahanat."
+    },
+    {
+      "word": "Clarity",
+      "meaning": "Zehan ka bilkul saaf hona ke kya karna hai aur kyun karna hai."
+    },
+    {
+      "word": "Devotion",
+      "meaning": "Poore dil aur lagan ke sath kisi maqsad ya rishtay se jure rehna."
+    },
+    {
+      "word": "Endeavor",
+      "meaning": "Kisi mushkil magar achay maqsad ko hasil karne ki sanjeeda koshish."
+    },
+    {
+      "word": "Fortitude",
+      "meaning": "Dard ya mushkilat ka samna himmat aur sabar ke sath karna."
+    },
+    {
+      "word": "Grace",
+      "meaning": "Saadgi, izzat aur husn-e-akhlaq ke sath chalna aur bolna."
+    },
+    {
+      "word": "Humility",
+      "meaning": "Kamyabi aur ilm ke bawajood aajizi aur narmi ikhtiyar karna."
+    },
+    {
+      "word": "Insight",
+      "meaning": "Satah se neeche ja kar kisi baat ki asli haqeeqat samajh lena."
+    },
+    {
+      "word": "Kindred",
+      "meaning": "Wo log jin ki soch, mizaj aur dil ek doosre se milte hon."
+    },
+    {
+      "word": "Lively",
+      "meaning": "Tazadam, muskurata hua aur har mehfil mein jaan dalne wala."
+    },
+    {
+      "word": "Mindful",
+      "meaning": "Har lafz aur amal ko soch samajh kar aur present reh kar karna."
+    },
+    {
+      "word": "Nobility",
+      "meaning": "Buland kirdar, sharafat aur behtareen akhlaq."
+    },
+    {
+      "word": "Oasis",
+      "meaning": "Mushkil ya thakan bhari duniya mein sukoon dene wali jagah ya dost."
+    },
+    {
+      "word": "Poise",
+      "meaning": "Har haal mein khud par qabu, tameez aur waqar rakhna."
+    },
+    {
+      "word": "Quest",
+      "meaning": "Kisi aham sachai, ilm ya khwab ki talaash ka safar."
+    },
+    {
+      "word": "Reverie",
+      "meaning": "Kisi pyare khayal ya khwab mein khone ki pursukoon kaifiyat."
+    },
+    {
+      "word": "Steadfast",
+      "meaning": "Haq aur apne usoolon par bina dagmagaye khare rehna."
+    },
+    {
+      "word": "Triumph",
+      "meaning": "Lambay safar aur mehnat ke baad milne wali shandar jeet."
+    },
+    {
+      "word": "Uplift",
+      "meaning": "Kisi toote hue ya thake hue shakhs ka hausla buland karna."
+    },
+    {
+      "word": "Valor",
+      "meaning": "Khatre ya mushkil ke samne bina dare sachai ke liye khare hona."
+    },
+    {
+      "word": "Warmth",
+      "meaning": "Alfaaz aur rawaiye mein wo apnapan jo dil ko sukoon de."
+    },
+    {
+      "word": "Zest",
+      "meaning": "Zindagi ko poori zinda-dili aur shauq ke sath jeene ka maza."
+    },
+    {
+      "word": "Aesthetic",
+      "meaning": "Khoobsurti, rangon aur tarteeb ko dil se mehsoos karne ki his."
+    },
+    {
+      "word": "Boundless",
+      "meaning": "Jis ki koi had na ho — jaise ilm seekhne ka shauq."
+    },
+    {
+      "word": "Cherish",
+      "meaning": "Kisi pyaare lamhe ya insaan ko dil se sambhal kar qadr karna."
+    },
+    {
+      "word": "Dexterity",
+      "meaning": "Haathon ya dimagh ki tezi aur safai ke sath kaam karne ki maharat."
+    },
+    {
+      "word": "Enrich",
+      "meaning": "Ilm, tajurbe ya mohabbat se zindagi ko mazeed qeemti banana."
+    },
+    {
+      "word": "Finesse",
+      "meaning": "Kisi mushkil kaam ko intehai safai aur nafasat se anjaam dena."
+    },
+    {
+      "word": "Glimmer",
+      "meaning": "Andhere mein umeed ki ek chhoti magar roshan kiran."
+    },
+    {
+      "word": "Horizon",
+      "meaning": "Wo door ka kinara jahan zameen aur aasman milte dikhte hain — naye imkanat."
+    },
+    {
+      "word": "Illumine",
+      "meaning": "Kisi ke zehan ya zindagi ko ilm aur mohabbat se roshan karna."
+    },
+    {
+      "word": "Journey",
+      "meaning": "Sirf manzil nahi, raaste mein seekhe gaye saare sabaq aur yaadein."
+    },
+    {
+      "word": "Keepsake",
+      "meaning": "Kisi pyare dost ki yaad mein sambhal kar rakhi gayi chhoti si nishani."
+    },
+    {
+      "word": "Legacy",
+      "meaning": "Wo achay kaam aur yaadein jo hum apne baad duniya mein chhor jate hain."
+    },
+    {
+      "word": "Marvel",
+      "meaning": "Kudrat ya insaani hunar ka koi aisa karnama jis par dil wah kar uthe."
+    },
+    {
+      "word": "Nectar",
+      "meaning": "Phoolon ka meetha ras — ya kisi pyari guftagu ka maza."
+    },
+    {
+      "word": "Outshine",
+      "meaning": "Apni mehnat aur kirdar se bheed mein alag aur roshan dikhayi dena."
+    },
+    {
+      "word": "Pinnacle",
+      "meaning": "Kisi pahar ya kamyabi ki sab se oonchi choti."
+    },
+    {
+      "word": "Quaint",
+      "meaning": "Purane zamane jaisa pyaara, sada aur dilkash andaaz."
+    },
+    {
+      "word": "Resonate",
+      "meaning": "Kisi baat ka dil ki gheraiyon mein utar kar sacha mehsoos hona."
+    },
+    {
+      "word": "Solace",
+      "meaning": "Udaasi ya thakan mein milne wali naram tasalli."
+    },
+    {
+      "word": "Talisman",
+      "meaning": "Koi aisi yaad ya cheez jo hamesha hausla aur himmat yaad dilaye."
+    },
+    {
+      "word": "Unity",
+      "meaning": "Mukhtalif logon ka ek achay maqsad par ikhatta aur mazboot hona."
+    },
+    {
+      "word": "Verve",
+      "meaning": "Kaam ya art mein chhupa hua zinda josh aur energy."
+    },
+    {
+      "word": "Wholesome",
+      "meaning": "Dil, zehan aur sehat ke liye bilkul saaf, positive aur behtareen."
+    },
+    {
+      "word": "Yearning",
+      "meaning": "Kisi khwab ya manzil ko paane ki dil ki gehri tadap."
+    },
+    {
+      "word": "Zen",
+      "meaning": "Be-shor, mutawazan aur bilkul pursukoon zehni haalat."
+    },
+    {
+      "word": "Khwab",
+      "meaning": "Urdu lafz: wo roshan tasveer jo mustaqbil ke iradon ko zinda rakhti hai."
+    },
+    {
+      "word": "Sukoon",
+      "meaning": "Urdu lafz: shukar, sabar aur saaf dil se hasil hone wali sab se bari daulat."
+    }
+  ]
+}

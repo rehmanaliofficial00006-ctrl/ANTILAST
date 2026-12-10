@@ -1,0 +1,102 @@
+[
+  {
+    "timestamp": "2026-12-08T04:18:15.380Z",
+    "file": "d-self.js",
+    "message": "[Mode] Changed to SELF by Owner (923001112223@s.whatsapp.net)"
+  },
+  {
+    "timestamp": "2026-12-08T04:18:15.385Z",
+    "file": "debugenergi.js",
+    "message": "[debug] targetJid: 923001112223@s.whatsapp.net"
+  },
+  {
+    "timestamp": "2026-12-08T04:18:15.386Z",
+    "file": "debugenergi.js",
+    "message": "[debug] cleanJid: 923001112223"
+  },
+  {
+    "timestamp": "2026-12-08T04:18:15.387Z",
+    "file": "debugenergi.js",
+    "message": "[debug] keys in db: [\"923001112223\"]"
+  },
+  {
+    "timestamp": "2026-12-08T04:18:15.389Z",
+    "file": "debugenergi.js",
+    "message": "[debug] raw before: 99999"
+  },
+  {
+    "timestamp": "2026-12-08T04:18:15.391Z",
+    "file": "debugenergi.js",
+    "message": "[debug] updateEnergi nateeja: -1"
+  },
+  {
+    "timestamp": "2026-12-08T04:18:15.392Z",
+    "file": "debugenergi.js",
+    "message": "[debug] raw after: 99999"
+  },
+  {
+    "timestamp": "2026-12-08T04:18:15.408Z",
+    "file": "debugenergi.js",
+    "message": "[debugenergi] save nateeja: true"
+  },
+  {
+    "timestamp": "2026-12-08T04:18:16.857Z",
+    "file": "clearsesi.js",
+    "message": "Unable to scan directory: Error: ENOENT: no such file or directory, scandir 'C:\\Users\\new\\Downloads\\New folder\\FINALMD-main\\sessions'"
+  },
+  {
+    "timestamp": "2026-12-08T04:18:19.306Z",
+    "file": "speedtest.js",
+    "message": "[SpeedTest] Error: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca"
+  },
+  {
+    "timestamp": "2026-12-08T04:21:06.870Z",
+    "file": "d-self.js",
+    "message": "[Mode] Changed to SELF by Owner (923001112223@s.whatsapp.net)"
+  },
+  {
+    "timestamp": "2026-12-08T04:21:06.876Z",
+    "file": "debugenergi.js",
+    "message": "[debug] targetJid: 923001112223@s.whatsapp.net"
+  },
+  {
+    "timestamp": "2026-12-08T04:21:06.878Z",
+    "file": "debugenergi.js",
+    "message": "[debug] cleanJid: 923001112223"
+  },
+  {
+    "timestamp": "2026-12-08T04:21:06.880Z",
+    "file": "debugenergi.js",
+    "message": "[debug] keys in db: [\"923001112223\"]"
+  },
+  {
+    "timestamp": "2026-12-08T04:21:06.882Z",
+    "file": "debugenergi.js",
+    "message": "[debug] raw before: 99999"
+  },
+  {
+    "timestamp": "2026-12-08T04:21:06.884Z",
+    "file": "debugenergi.js",
+    "message": "[debug] updateEnergi nateeja: -1"
+  },
+  {
+    "timestamp": "2026-12-08T04:21:06.886Z",
+    "file": "debugenergi.js",
+    "message": "[debug] raw after: 99999"
+  },
+  {
+    "timestamp": "2026-12-08T04:21:06.916Z",
+    "file": "debugenergi.js",
+    "message": "[debugenergi] save nateeja: true"
+  },
+  {
+    "timestamp": "2026-12-08T04:21:09.403Z",
+    "file": "clearsesi.js",
+    "message": "Unable to scan directory: Error: ENOENT: no such file or directory, scandir 'C:\\Users\\new\\Downloads\\New folder\\FINALMD-main\\sessions'"
+  },
+  {
+    "timestamp": "2026-12-08T04:21:13.774Z",
+    "file": "speedtest.js",
+    "message": "[SpeedTest] Error: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca"
+  }
+]

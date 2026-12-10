@@ -1,0 +1,107 @@
+{
+  "lang": "mixed",
+  "items": [
+    {
+      "t": "Khana Khane Se Pehle",
+      "ar": "بِسْمِ اللّٰہِ وَعَلٰی بَرَکَۃِ اللّٰہِ",
+      "ur": "Allah ke naam se aur Allah ki barkat ke sath.",
+      "ref": "Sunan Abi Dawud / Tirmidhi"
+    },
+    {
+      "t": "Khana Khane Ke Baad",
+      "ar": "اَلْحَمْدُ لِلّٰہِ الَّذِیْ اَطْعَمَنَا وَسَقَانَا وَجَعَلَنَا مُسْلِمِیْنَ",
+      "ur": "Tamam tareefein Allah ke liye hain jis ne humein khilaya aur pilaya aur humein Musalman banaya.",
+      "ref": "Sunan Abi Dawud: 3850 / Tirmidhi: 3457"
+    },
+    {
+      "t": "Ilm Mein Izafe Ki Dua",
+      "ar": "رَبِّ زِدْنِیْ عِلْمًا",
+      "ur": "Aye mere Rab! Mere ilm mein izafa farma.",
+      "ref": "Surah Ta-Ha (20:114)"
+    },
+    {
+      "t": "Ghar Se Nikalne Ki Dua",
+      "ar": "بِسْمِ اللّٰہِ تَوَکَّلْتُ عَلَی اللّٰہِ وَلَا حَوْلَ وَلَا قُوَّۃَ اِلَّا بِاللّٰہِ",
+      "ur": "Allah ke naam se, main ne Allah par bharosa kiya, aur neki karne ya gunah se bachne ki taqat sirf Allah ki taraf se hai.",
+      "ref": "Sunan Abi Dawud: 5095 / Tirmidhi: 3426"
+    },
+    {
+      "t": "Sone Se Pehle Ki Dua",
+      "ar": "اَللّٰھُمَّ بِاسْمِکَ اَمُوْتُ وَاَحْیَا",
+      "ur": "Aye Allah! Tere hi naam ke sath marta (sota) hun aur jeeta (uth-ta) hun.",
+      "ref": "Sahih Bukhari: 6324"
+    },
+    {
+      "t": "Neend Se Uthne Ki Dua",
+      "ar": "اَلْحَمْدُ لِلّٰہِ الَّذِیْ اَحْیَانَا بَعْدَ مَا اَمَاتَنَا وَاِلَیْہِ النُّشُوْرُ",
+      "ur": "Tamam tareefein Allah ke liye hain jis ne humein marne (sone) ke baad zinda kiya aur usi ki taraf lautna hai.",
+      "ref": "Sahih Bukhari: 6312"
+    },
+    {
+      "t": "Safar Ki Dua",
+      "ar": "سُبْحَانَ الَّذِیْ سَخَّرَ لَنَا ھٰذَا وَمَا کُنَّا لَہٗ مُقْرِنِیْنَ وَاِنَّا اِلٰی رَبِّنَا لَمُنْقَلِبُوْنَ",
+      "ur": "Paak hai wo zaat jis ne is sawari ko hamare qabu mein kar diya, halanke hum isay qabu karne wale na the, aur beshak hum apne Rab hi ki taraf lautne wale hain.",
+      "ref": "Surah Az-Zukhruf (43:13-14) / Sahih Muslim: 1342"
+    },
+    {
+      "t": "Masjid Mein Dakhil Hone Ki Dua",
+      "ar": "اَللّٰھُمَّ افْتَحْ لِیْ اَبْوَابَ رَحْمَتِکَ",
+      "ur": "Aye Allah! Mere liye apni rehmat ke darwaze khol de.",
+      "ref": "Sahih Muslim: 713"
+    },
+    {
+      "t": "Masjid Se Nikalne Ki Dua",
+      "ar": "اَللّٰھُمَّ اِنِّیْ اَسْئَلُکَ مِنْ فَضْلِکَ",
+      "ur": "Aye Allah! Beshak main Tujh se Tere fazal ka sawal karta hun.",
+      "ref": "Sahih Muslim: 713"
+    },
+    {
+      "t": "Dunya O Akhirat Ki Bhalai (Rabbana Atina)",
+      "ar": "رَبَّنَا آتِنَا فِی الدُّنْیَا حَسَنَۃً وَّفِی الْآخِرَۃِ حَسَنَۃً وَّقِنَا عَذَابَ النَّارِ",
+      "ur": "Aye hamare Rab! Humein dunya mein bhi bhalai ata farma aur akhirat mein bhi bhalai, aur humein aag ke azaab se bacha.",
+      "ref": "Surah Al-Baqarah (2:201) / Sahih Bukhari: 4522"
+    },
+    {
+      "t": "Waldain Ke Liye Dua",
+      "ar": "رَبِّ ارْحَمْھُمَا کَمَا رَبَّیَانِیْ صَغِیْرًا",
+      "ur": "Aye mere Rab! Un dono (maa-baap) par reham farma jis tarah unhon ne bachpan mein meri parwarish ki.",
+      "ref": "Surah Al-Isra (17:24)"
+    },
+    {
+      "t": "Kaam Mein Aasani Ki Dua (Hazrat Musa A.S.)",
+      "ar": "رَبِّ اشْرَحْ لِیْ صَدْرِیْ وَیَسِّرْ لِیْ اَمْرِیْ",
+      "ur": "Aye mere Rab! Mera seena khol de aur mera kaam mere liye aasan farma de.",
+      "ref": "Surah Ta-Ha (20:25-26)"
+    },
+    {
+      "t": "Mushkil O Gham Door Karne Ki Dua",
+      "ar": "لَا اِلٰہَ اِلَّا اَنْتَ سُبْحَانَکَ اِنِّیْ کُنْتُ مِنَ الظّٰلِمِیْنَ",
+      "ur": "Tere siwa koi mabood nahi, Tu paak hai, beshak main hi gunahgaron mein se tha.",
+      "ref": "Surah Al-Anbiya (21:87) / Tirmidhi: 3505"
+    },
+    {
+      "t": "Bakhshish Aur Reham Ki Dua (Hazrat Adam A.S.)",
+      "ar": "رَبَّنَا ظَلَمْنَا اَنْفُسَنَا وَاِنْ لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَکُوْنَنَّ مِنَ الْخٰسِرِیْنَ",
+      "ur": "Aye hamare Rab! Hum ne apni jaanon par zulm kiya, aur agar Tu ne humein na bakhsha aur hum par reham na farmaya to hum zaroor nuqsan uthane walon mein se ho jayein ge.",
+      "ref": "Surah Al-Araf (7:23)"
+    },
+    {
+      "t": "Aaina Dekhne Ki Dua",
+      "ar": "اَللّٰھُمَّ حَسَّنْتَ خَلْقِیْ فَحَسِّنْ خُلُقِیْ",
+      "ur": "Aye Allah! Jis tarah Tu ne meri shakal-o-soorat achhi banayi, mere akhlaq bhi achhe bana de.",
+      "ref": "Musnad Ahmad / Sahih al-Jami"
+    },
+    {
+      "t": "Barish Dekhte Waqt Ki Dua",
+      "ar": "اَللّٰھُمَّ صَیِّبًا نَافِعًا",
+      "ur": "Aye Allah! Is barish ko faida dene wali barish bana de.",
+      "ref": "Sahih Bukhari: 1032"
+    },
+    {
+      "t": "Zikar O Shukar Aur Ibadaat Mein Madad Ki Dua",
+      "ar": "اَللّٰھُمَّ اَعِنِّیْ عَلٰی ذِکْرِکَ وَشُکْرِکَ وَحُسْنِ عِبَادَتِکَ",
+      "ur": "Aye Allah! Apne zikr, apne shukar aur behtareen ibadat par meri madad farma.",
+      "ref": "Sunan Abi Dawud: 1522"
+    }
+  ]
+}

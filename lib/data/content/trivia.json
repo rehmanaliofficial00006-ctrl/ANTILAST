@@ -1,0 +1,405 @@
+{
+  "lang": "mixed",
+  "items": [
+    {
+      "q": "Japan ka capital (darul hukoomat) kya hai?",
+      "a": "tokyo"
+    },
+    {
+      "q": "Duniya mein kul kitne baray-azam (continents) hain?",
+      "a": "7"
+    },
+    {
+      "q": "Kis sayyare (planet) ko Red Planet kaha jata hai?",
+      "a": "mars"
+    },
+    {
+      "q": "Japan ki currency ka naam kya hai?",
+      "a": "yen"
+    },
+    {
+      "q": "Kis janwar ko \"Jungle ka Badshah\" kaha jata hai?",
+      "a": "lion"
+    },
+    {
+      "q": "Leap Year mein kul kitne din hote hain?",
+      "a": "366"
+    },
+    {
+      "q": "JavaScript programming language kis ne banayi?",
+      "a": "brendan eich"
+    },
+    {
+      "q": "Insaan saans lene ke liye kaunsi gas istemal karte hain?",
+      "a": "oxygen"
+    },
+    {
+      "q": "Duniya ka sab se bara mammal (jaanwar) kaunsa hai?",
+      "a": "blue whale"
+    },
+    {
+      "q": "Chemistry mein Gold ka chemical symbol kya hai?",
+      "a": "au"
+    },
+    {
+      "q": "Rainbow (Qaus-e-Qazah) mein kul kitne rang hote hain?",
+      "a": "7"
+    },
+    {
+      "q": "Duniya ki sab se oonchi choti ka naam kya hai?",
+      "a": "everest"
+    },
+    {
+      "q": "Insaani jism mein khoon pump karne wala uzw (organ) kaunsa hai?",
+      "a": "heart"
+    },
+    {
+      "q": "Australia ka capital shehar kaunsa hai?",
+      "a": "canberra"
+    },
+    {
+      "q": "Electric light bulb kis ne mashoor aur practical banaya?",
+      "a": "thomas edison"
+    },
+    {
+      "q": "Cube (mukaab) ki kul kitni sides (faces) hoti hain?",
+      "a": "6"
+    },
+    {
+      "q": "Leaning Tower of Pisa kis mulk mein waqai hai?",
+      "a": "italy"
+    },
+    {
+      "q": "Theory of Relativity kis scientist ne pesh ki?",
+      "a": "albert einstein"
+    },
+    {
+      "q": "South Korea ki currency ka naam kya hai?",
+      "a": "won"
+    },
+    {
+      "q": "Pakistan ka capital shehar kaunsa hai?",
+      "a": "islamabad"
+    },
+    {
+      "q": "Pani (Water) ka chemical formula kya hai?",
+      "a": "h2o"
+    },
+    {
+      "q": "Duniya ka sab se bara samandar (ocean) kaunsa hai?",
+      "a": "pacific"
+    },
+    {
+      "q": "Pakistan ki sab se oonchi choti (aur duniya ki 2nd highest) ka naam kya hai?",
+      "a": "k2"
+    },
+    {
+      "q": "Sooraj ke sab se qareeb sayyara (planet) kaunsa hai?",
+      "a": "mercury"
+    },
+    {
+      "q": "Football team mein maidan par kitne khiladi hote hain?",
+      "a": "11"
+    },
+    {
+      "q": "Cricket match mein ek over mein kitni legal balls hoti hain?",
+      "a": "6"
+    },
+    {
+      "q": "Duniya ka sab se tez daudne wala zameeni janwar kaunsa hai?",
+      "a": "cheetah"
+    },
+    {
+      "q": "Turkey ka capital shehar kaunsa hai?",
+      "a": "ankara"
+    },
+    {
+      "q": "Canada ka capital shehar kaunsa hai?",
+      "a": "ottawa"
+    },
+    {
+      "q": "Silver (Chandi) ka chemical symbol kya hai?",
+      "a": "ag"
+    },
+    {
+      "q": "Iron (Loha) ka chemical symbol kya hai?",
+      "a": "fe"
+    },
+    {
+      "q": "Sodium ka chemical symbol kya hai?",
+      "a": "na"
+    },
+    {
+      "q": "Oxygen gas ka chemical symbol kya hai?",
+      "a": "o"
+    },
+    {
+      "q": "Carbon Dioxide ka chemical formula kya hai?",
+      "a": "co2"
+    },
+    {
+      "q": "Insaani jism mein kul kitni haddiyan (adult human bones) hoti hain?",
+      "a": "206"
+    },
+    {
+      "q": "Octopus ke paas kul kitne dil hote hain?",
+      "a": "3"
+    },
+    {
+      "q": "Pakistan kis tareekh ko wajood mein aaya? (Year batayein)",
+      "a": "1947"
+    },
+    {
+      "q": "Pakistan ka qaumi phool kaunsa hai?",
+      "a": "jasmine"
+    },
+    {
+      "q": "Pakistan ka qaumi khel kaunsa hai?",
+      "a": "hockey"
+    },
+    {
+      "q": "Pakistan ka qaumi shair (National Poet) kaun hain?",
+      "a": "allama iqbal"
+    },
+    {
+      "q": "World Wide Web (WWW) kis ne ijad kiya?",
+      "a": "tim berners lee"
+    },
+    {
+      "q": "Telephone ki ijad kis ne ki?",
+      "a": "alexander graham bell"
+    },
+    {
+      "q": "Gravity (kashish-e-saqal) ka qanoon kis scientist ne diya?",
+      "a": "isaac newton"
+    },
+    {
+      "q": "Mona Lisa mashoor painting kis ne banayi?",
+      "a": "leonardo da vinci"
+    },
+    {
+      "q": "Duniya ka sab se bara mulk raqbay (area) ke lihaz se kaunsa hai?",
+      "a": "russia"
+    },
+    {
+      "q": "Duniya ka sab se chhota mulk raqbay ke lihaz se kaunsa hai?",
+      "a": "vatican city"
+    },
+    {
+      "q": "Duniya ka sab se lamba darya (Nile) kis baray-azam mein hai?",
+      "a": "africa"
+    },
+    {
+      "q": "Amazon rainforest kis baray-azam mein waqai hai?",
+      "a": "south america"
+    },
+    {
+      "q": "Egypt mein mashoor ahram (Pyramids) kis shehar ke qareeb hain?",
+      "a": "giza"
+    },
+    {
+      "q": "Saudi Arabia ka capital shehar kaunsa hai?",
+      "a": "riyadh"
+    },
+    {
+      "q": "UAE ka capital shehar kaunsa hai?",
+      "a": "abu dhabi"
+    },
+    {
+      "q": "UK (Britain) ka capital shehar kaunsa hai?",
+      "a": "london"
+    },
+    {
+      "q": "France ka capital shehar kaunsa hai?",
+      "a": "paris"
+    },
+    {
+      "q": "Germany ka capital shehar kaunsa hai?",
+      "a": "berlin"
+    },
+    {
+      "q": "China ka capital shehar kaunsa hai?",
+      "a": "beijing"
+    },
+    {
+      "q": "India ka capital shehar kaunsa hai?",
+      "a": "new delhi"
+    },
+    {
+      "q": "Bangladesh ka capital shehar kaunsa hai?",
+      "a": "dhaka"
+    },
+    {
+      "q": "Iran ka capital shehar kaunsa hai?",
+      "a": "tehran"
+    },
+    {
+      "q": "Italy ka capital shehar kaunsa hai?",
+      "a": "rome"
+    },
+    {
+      "q": "Spain ka capital shehar kaunsa hai?",
+      "a": "madrid"
+    },
+    {
+      "q": "Brazil ka capital shehar kaunsa hai?",
+      "a": "brasilia"
+    },
+    {
+      "q": "USA ka capital shehar kaunsa hai?",
+      "a": "washington dc"
+    },
+    {
+      "q": "Solar System ka sab se bara sayyara (planet) kaunsa hai?",
+      "a": "jupiter"
+    },
+    {
+      "q": "Kis sayyare ke gird sab se mashoor aur bade rings (halqay) hain?",
+      "a": "saturn"
+    },
+    {
+      "q": "Zameen ka qudrati satellite kaunsa hai?",
+      "a": "moon"
+    },
+    {
+      "q": "Hawa mein sab se zyada miqdar mein kaunsi gas maujood hai?",
+      "a": "nitrogen"
+    },
+    {
+      "q": "Pauday suraj ki roshni se apni khurak kis amal se banate hain?",
+      "a": "photosynthesis"
+    },
+    {
+      "q": "Duniya ka sab se bara parinda (jo ur nahi sakta) kaunsa hai?",
+      "a": "ostrich"
+    },
+    {
+      "q": "Kaunsi parinda sab se tez gote/udaan (Peregrine Falcon) mein mashoor hai?",
+      "a": "falcon"
+    },
+    {
+      "q": "Kis janwar ko \"Registan ka Jahaz\" kaha jata hai?",
+      "a": "camel"
+    },
+    {
+      "q": "Olympic Games har kitne saal baad hote hain?",
+      "a": "4"
+    },
+    {
+      "q": "Cricket World Cup 1992 kis mulk ne jeeta tha?",
+      "a": "pakistan"
+    },
+    {
+      "q": "Ek ghante mein kul kitne seconds hote hain?",
+      "a": "3600"
+    },
+    {
+      "q": "Ek din mein kul kitne minutes hote hain?",
+      "a": "1440"
+    },
+    {
+      "q": "Triangle (musallas) ke andaruni angles ka majmua kitne degrees hota hai?",
+      "a": "180"
+    },
+    {
+      "q": "Circle ka poora chakkar kitne degrees ka hota hai?",
+      "a": "360"
+    },
+    {
+      "q": "Binary number system sirf kin do digits par mushtamil hota hai?",
+      "a": "0 aur 1"
+    },
+    {
+      "q": "Computer mein CPU ka full form kya hai?",
+      "a": "central processing unit"
+    },
+    {
+      "q": "Computer mein RAM ka full form kya hai?",
+      "a": "random access memory"
+    },
+    {
+      "q": "Internet par HTTP ka full form kya hai?",
+      "a": "hypertext transfer protocol"
+    },
+    {
+      "q": "Website pages banane ki buniyadi markup language kaunsi hai?",
+      "a": "html"
+    },
+    {
+      "q": "Duniya ki sab se gehri samandari jagah ka naam kya hai?",
+      "a": "mariana trench"
+    },
+    {
+      "q": "Vitamin C ki kami se kaunsi beemari hoti hai?",
+      "a": "scurvy"
+    },
+    {
+      "q": "Sooraj ki roshni se insaani jild kaunsa Vitamin banati hai?",
+      "a": "vitamin d"
+    },
+    {
+      "q": "Insaani khoon ka pH level kitna hota hai (approx)?",
+      "a": "7.4"
+    },
+    {
+      "q": "Table Salt (aam namak) ka chemical naam kya hai?",
+      "a": "sodium chloride"
+    },
+    {
+      "q": "Diamond kis ek element ki shakal hai?",
+      "a": "carbon"
+    },
+    {
+      "q": "Chess board par kul kitne khane (squares) hote hain?",
+      "a": "64"
+    },
+    {
+      "q": "Taj Mahal kis shehar mein waqai hai?",
+      "a": "agra"
+    },
+    {
+      "q": "Badshahi Mosque kis shehar mein waqai hai?",
+      "a": "lahore"
+    },
+    {
+      "q": "Faisal Mosque kis shehar mein waqai hai?",
+      "a": "islamabad"
+    },
+    {
+      "q": "Minar-e-Pakistan kis shehar mein waqai hai?",
+      "a": "lahore"
+    },
+    {
+      "q": "Mazar-e-Quaid kis shehar mein waqai hai?",
+      "a": "karachi"
+    },
+    {
+      "q": "Quran Majeed mein kul kitni Surahs hain?",
+      "a": "114"
+    },
+    {
+      "q": "Quran Majeed ki sab se pehli Surah kaunsi hai?",
+      "a": "al-fatiha"
+    },
+    {
+      "q": "Quran Majeed ki sab se bari Surah kaunsi hai?",
+      "a": "al-baqarah"
+    },
+    {
+      "q": "Islam ke buniyadi arkaan (pillars) kitne hain?",
+      "a": "5"
+    },
+    {
+      "q": "Saal ka sab se lamba din (Northern Hemisphere) kis mahine mein hota hai?",
+      "a": "june"
+    },
+    {
+      "q": "Piano ke standard full keyboard mein kitni keys hoti hain?",
+      "a": "88"
+    },
+    {
+      "q": "Duniya ka sab se bara registan (antarctic polar desert ko shamil karte hue) kaunsa hai?",
+      "a": "antarctica"
+    }
+  ]
+}
